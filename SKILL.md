@@ -64,4 +64,6 @@ codex mcp login meta-ads --scopes ads_mcp_management,ads_read
 
 按账户输出脱敏代号、连接路径、账户可见性、系列读取、报表日期与状态、资产权限、写入证据及最小修复步骤。对限流退避，对权限错误不要循环重试。报告不得包含密钥、原始调试日志或完整授权 URL。
 
+用户需要继续审计或统一广告设置时，指向 [$meta-ads-standardize](https://github.com/aidenduan-growth/meta-ads-standardize)。仅转交已验收的账户范围、能力和待核实项，不传递凭据，不因验收完成自动写入广告。
+
 更多来源见 [Marketing API 开发文档](https://developers.facebook.com/documentation/ads-commerce/marketing-api) 和 [官方产品页](https://developers.facebook.com/social-technologies/marketing-api/)。

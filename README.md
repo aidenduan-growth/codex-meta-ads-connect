@@ -1,10 +1,12 @@
-# Codex × Meta Ads
+# Codex × Meta Ads Connect
+
+**01　连接与验收**　→　[02　广告设置与 UTM 标准化](https://github.com/aidenduan-growth/meta-ads-standardize)
 
 **让 Codex 连接 Meta Ads，并逐个确认哪些广告账户能读、哪些报表能查、哪些权限还缺。**
 
 [安装](#安装) · [第一次连接](#第一次连接) · [故障排查](#故障排查) · [English](#english)
 
-[![Meta Marketing API 官方产品页](https://raw.githubusercontent.com/aidenduan-growth/meta-ads-standardize/main/assets/marketing-api-overview.jpg)](https://developers.facebook.com/social-technologies/marketing-api/)
+[![Meta Marketing API 官方产品页](assets/marketing-api-overview.jpg)](https://developers.facebook.com/social-technologies/marketing-api/)
 
 <sub>图片来自 Meta for Developers。本项目为独立开发的 Codex Skill，与 Meta 和 OpenAI 无官方隶属关系。</sub>
 
@@ -63,6 +65,12 @@ python3 "${CODEX_HOME:-$HOME/.codex}/skills/codex-meta-ads-connect/scripts/prefl
 | Market A | 成功 | 成功 | 未实测 | 可以开展只读分析 |
 | Market B | 成功 | 无记录 | 未实测 | 改用已知有消耗的日期核查 |
 | Market C | 不可见 | 未查询 | 未实测 | 检查合作伙伴授权与资产选择 |
+
+## 下一步 · 从验收到配置
+
+确认目标账户、系列、广告组和创意可读后，把已验收的账户范围交给 [Meta Ads Standardize](https://github.com/aidenduan-growth/meta-ads-standardize)。只传递必要的账户上下文，凭据留在原连接。Connect 不提交广告改动，也不自动启动下一步。
+
+> 使用 $meta-ads-standardize 检查刚才通过验收的系列。按市场列出自动版位、翻译、落地页与 UTM 的差异，先不修改。
 
 ## 故障排查
 
