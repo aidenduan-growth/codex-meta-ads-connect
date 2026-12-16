@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex × Meta Ads"
+  short_description: "连接 Meta Ads，核对 OAuth 权限、广告资产和报表读取能力"
+  default_prompt: "使用 $codex-meta-ads-connect 检查我的 Meta Ads 连接，逐账户只读验证系列与报表，不修改广告。"
