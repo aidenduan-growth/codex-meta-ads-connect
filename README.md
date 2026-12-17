@@ -6,7 +6,7 @@
 
 **让 Codex 连接 Meta Ads，并逐个确认哪些广告账户能读、哪些报表能查、哪些权限还缺。**
 
-[安装](#安装) · [第一次连接](#第一次连接) · [故障排查](#故障排查) · [English](#english)
+[Installation](#installation) · [第一次连接](#第一次连接) · [故障排查](#故障排查) · [English](#english)
 
 ![OAuth、MCP 与 API 权限核验路径](assets/access-map.svg)
 
@@ -35,15 +35,30 @@
 | 系列和 Insights 可读 | 相应账户具有数据读取能力 | 预算、创意或投放状态能否修改 |
 | 指定操作已提交并回读一致 | 该身份在该资产上的这一操作已验证 | 其他操作、其他资产仍需单独判断 |
 
-## 安装
+## Installation
 
-在 macOS 或 Linux 终端执行以下命令。若已存在同名目录，请先检查本地版本。
+展开对应系统的安装命令。若已存在同名目录，请先检查本地版本和未提交的修改。
+
+<details>
+<summary><strong>macOS / Linux · Terminal</strong></summary>
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 git clone https://github.com/aidenduan-growth/codex-meta-ads-connect.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/codex-meta-ads-connect"
 ```
+
+</details>
+
+<details>
+<summary><strong>Windows · PowerShell</strong></summary>
+
+```powershell
+$root = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME ".codex" }
+git clone https://github.com/aidenduan-growth/codex-meta-ads-connect.git (Join-Path $root "skills/codex-meta-ads-connect")
+```
+
+</details>
 
 重启 Codex，在新对话里调用技能。安装只添加工作流程和本地检查脚本。访问真实账户仍需要 Meta 授权。
 
@@ -61,16 +76,6 @@ git clone https://github.com/aidenduan-growth/codex-meta-ads-connect.git \
 4. **团队需要新建应用**　由管理员按照[开发者配置指南](references/setup.md)创建 App、添加用例、登记回调并分配资产。使用者再独立登录。
 
 Meta 官方服务地址为 `https://mcp.facebook.com/ads`。自有应用接入 MCP 时，最低权限组合为 `ads_mcp_management` 加 `ads_read` 或 `ads_management`。只读验收优先选择 `ads_mcp_management` 和 `ads_read`。具体见 [Meta Ads MCP 接入要求](https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-get-started)。
-
-
-### Windows 安装
-
-在 PowerShell 中运行。若已安装，先检查本地修改。
-
-```powershell
-$root = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME ".codex" }
-git clone https://github.com/aidenduan-growth/codex-meta-ads-connect.git (Join-Path $root "skills/codex-meta-ads-connect")
-```
 
 ### 可选的本机预检
 
