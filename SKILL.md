@@ -1,6 +1,8 @@
 ---
 name: codex-meta-ads-connect
-description: Connect Codex to Meta Ads through the official Ads MCP server or verify an existing Marketing API integration. 用于首次连接、团队应用 OAuth、回调错误、缺失广告账户、主页及 Instagram 权限排查和逐账户只读验收。不执行投放或广告设置变更。
+description: Connect Codex to Meta Ads through the official Ads MCP server or verify an existing Marketing API integration. 用于首次连接、开发者 App 创建、权限选择、团队应用 OAuth、回调错误、缺失广告账户、主页及 Instagram 权限排查和逐账户只读验收。不执行投放或广告设置变更。
+metadata:
+  version: "2.0.0"
 ---
 
 # Codex 接入 Meta Ads
@@ -17,6 +19,8 @@ description: Connect Codex to Meta Ads through the official Ads MCP server or ve
 - 已有独立 Marketing API 集成时，可直接按第 3 步验证它。API 与 MCP 的身份、范围、可见资产和可执行动作分列报告。不要从 Codex 凭据缓存提取 OAuth 令牌给其他客户端。
 
 ## 2 · 配置官方 MCP 与 OAuth
+
+首次配置、权限不足或回调失败时，先读[应用创建、权限矩阵与故障定位](references/setup.md)。
 
 先核对 [Meta 接入要求](https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-get-started) 和 [Codex MCP 文档](https://developers.openai.com/codex/mcp/)，再运行本机帮助。只使用当前版本支持的选项。
 
